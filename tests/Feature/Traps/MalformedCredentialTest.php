@@ -17,6 +17,7 @@ it('WordPress login does not 500 when username is sent as an array', function ()
     $response = $this->post('/wp-admin/wp-login.php', ['log' => ['a', 'b'], 'pwd' => 'wrong']);
 
     $response->assertStatus(200);
+
     expect(CredentialAttempt::first()->password_matched)->toBeFalse();
 });
 
@@ -24,6 +25,7 @@ it('WordPress login does not 500 when password is sent as an array', function ()
     $response = $this->post('/wp-admin/wp-login.php', ['log' => 'admin', 'pwd' => ['x']]);
 
     $response->assertStatus(200);
+
     expect(CredentialAttempt::first()->password_matched)->toBeFalse();
 });
 
@@ -31,6 +33,7 @@ it('WordPress login does not 500 when credentials are JSON null', function (): v
     $response = $this->postJson('/wp-admin/wp-login.php', ['log' => null, 'pwd' => null]);
 
     $response->assertStatus(200);
+
     expect(CredentialAttempt::first()->password_matched)->toBeFalse();
 });
 
