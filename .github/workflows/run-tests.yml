@@ -32,6 +32,10 @@ jobs:
             testbench: 11.*
           - laravel: 12.*
             testbench: 10.*
+        exclude:
+          # PHP 8.6 needs Pest 5 (PHPUnit 13), which requires Laravel 13
+          - php: 8.6
+            laravel: 12.*
 
     name: P${{ matrix.php }} - L${{ matrix.laravel }} - ${{ matrix.stability }} - ${{ matrix.os }}
 

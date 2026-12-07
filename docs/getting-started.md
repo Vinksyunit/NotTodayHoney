@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- PHP 8.4+ (tested on 8.4, 8.5 and 8.6)
+- PHP 8.4+ (tested on 8.4, 8.5 and 8.6 — PHP 8.6 is tested with Laravel 13 only)
 - Laravel 12+
 
 ## Installation
