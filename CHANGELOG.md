@@ -4,6 +4,22 @@ All notable changes to `NotTodayHoney` will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## v0.2.0 - 2026-12-07
+
+### What's Changed
+
+#### Added
+
+- PHP 8.6 support (tested with Laravel 13) (#34)
+- Laravel 13 is now covered by CI (#34)
+
+#### Chores
+
+- Bump dev dependencies to latest minors (Larastan, Pint, Rector, PHPStan plugins, Testbench); Pest 5 used on PHP 8.6 (#34)
+- Run PHPStan on PHP 8.6; bump `shivammathur/setup-php` to 2.40.0 (#34)
+
+**Full Changelog**: https://github.com/Vinksyunit/NotTodayHoney/compare/v0.1.3...v0.2.0
+
 ## v0.1.3 - 2026-06-28
 
 ### What's Changed
