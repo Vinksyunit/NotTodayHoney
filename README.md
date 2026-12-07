@@ -8,7 +8,7 @@
   <a href="https://github.com/Vinksyunit/NotTodayHoney/actions?query=workflow%3A%22Fix+PHP+code+style+issues%22+branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/Vinksyunit/NotTodayHoney/fix-php-code-style-issues.yml?branch=main&label=code%20style&style=flat-square" alt="Code Style"></a>
   <a href="https://packagist.org/packages/vinksyunit/not-today-honey"><img src="https://img.shields.io/packagist/dt/vinksyunit/not-today-honey.svg?style=flat-square" alt="Total Downloads"></a>
   <img src="https://img.shields.io/packagist/php-v/vinksyunit/not-today-honey?logo=php" alt="PHP Version">
-  <img src="https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel" alt="Laravel Version">
+  <img src="https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20?logo=laravel" alt="Laravel Version">
   <img src="https://img.shields.io/packagist/l/vinksyunit/not-today-honey" alt="License">
 </p>
 
@@ -31,7 +31,7 @@ A Laravel honeypot package that simulates realistic admin pages (WordPress, phpM
 
 ## Requirements
 
-- PHP 8.4+
+- PHP 8.4+ (tested on 8.4, 8.5 and 8.6 — PHP 8.6 is tested with Laravel 13 only)
 - Laravel 12+
 
 ## Installation

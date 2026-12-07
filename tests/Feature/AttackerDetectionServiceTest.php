@@ -129,7 +129,7 @@ it('dispatches the matching event for whitelisted IPs with isTest() true', funct
 
     Event::assertDispatched(
         AttackerProbingEvent::class,
-        fn (AttackerProbingEvent $event): bool => $event->isTest() === true
+        fn (AttackerProbingEvent $event): bool => $event->isTest()
             && $event->getIp() === '127.0.0.1'
     );
 });
@@ -143,11 +143,11 @@ it('dispatches intrusion and attacking events for whitelisted IPs', function ():
 
     Event::assertDispatched(
         AttackerIntrusionAttemptEvent::class,
-        fn (AttackerIntrusionAttemptEvent $event): bool => $event->isTest() === true
+        fn (AttackerIntrusionAttemptEvent $event): bool => $event->isTest()
     );
     Event::assertDispatched(
         AttackerAttackingEvent::class,
-        fn (AttackerAttackingEvent $event): bool => $event->isTest() === true
+        fn (AttackerAttackingEvent $event): bool => $event->isTest()
     );
 });
 

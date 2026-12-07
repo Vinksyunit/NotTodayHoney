@@ -18,8 +18,6 @@ return RectorConfig::configure()
         codingStyle: true,
         typeDeclarations: true,
         typeDeclarationDocblocks: true,
-        instanceOf: true,
-        earlyReturn: true,
         carbon: true,
         rectorPreset: true,
     );
